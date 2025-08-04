@@ -1,0 +1,6 @@
+name: shearBrilliance
+version: '1.0-SNAPSHOT'
+main: mczju.shearBrilliance.ShearBrilliance
+api-version: '1.21'
+description: '监听剪刀移除狼铠事件并手动触发"华丽一剪"成就'
+author: 'mczju'
